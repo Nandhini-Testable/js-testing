@@ -1,0 +1,4 @@
+Notes
+=====
+
+This folder holds plain text notes only. There is no code, no build file and no dependency file on this branch.
