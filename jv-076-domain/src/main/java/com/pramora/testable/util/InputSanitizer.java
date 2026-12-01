@@ -9,6 +9,7 @@ import java.util.function.Predicate;
  * Predicate.not - all added in Java 11.
  * Example: {@code sanitize keeps at most 64 characters}.
  * Example: {@code mask of ab is a*}.
+ * Example: {@code isSafe of null is false}.
  */
 public final class InputSanitizer {
 

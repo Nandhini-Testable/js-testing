@@ -48,4 +48,9 @@ public class InputSanitizerTest {
     public void maskOfTwoCharacters() {
         assertEquals("a*", InputSanitizer.mask("ab"));
     }
+
+    @Test
+    public void nullIsNotSafe() {
+        assertFalse(InputSanitizer.isSafe(null));
+    }
 }
