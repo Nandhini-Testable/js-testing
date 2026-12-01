@@ -9,6 +9,7 @@ import com.pramora.testable.model.OrderLine;
  * this is the fixture for cognitive complexity, which penalises nesting where
  * cyclomatic complexity does not.
  * Example: {@code new silver customer with one 60000c line scores 55}.
+ * Example: {@code established customer with a 250000c order scores 20}.
  */
 public final class RiskScorer {
 
