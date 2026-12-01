@@ -38,4 +38,9 @@ public class DuplicateProcessorTest {
     public void nullOrderReturnsZero() {
         assertEquals(0L, new DuplicateProcessorB().process(null));
     }
+
+    @Test
+    public void roundsUpToTheNearestFiveCents() {
+        assertEquals(335L, new DuplicateProcessorA().process(order(1, 333L)));
+    }
 }
