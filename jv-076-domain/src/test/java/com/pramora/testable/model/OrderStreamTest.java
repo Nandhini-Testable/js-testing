@@ -90,4 +90,9 @@ public class OrderStreamTest {
             assertEquals(2, lines.size());
         }
     }
+
+    @Test
+    public void lineCountCountsLines() {
+        assertEquals(2, order().lineCount());
+    }
 }
