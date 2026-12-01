@@ -82,4 +82,9 @@ public class PricingServiceTest {
     public void tenUnitsIsBulk() {
         assertTrue(service.isBulkOrder(order(LoyaltyTier.SILVER, 5, 100L, 10)));
     }
+
+    @Test
+    public void silverOrderGetsThreePercentAndPaysShipping() {
+        assertEquals(1769L, service.priceCents(order(LoyaltyTier.SILVER, 5, 1000L, 1)));
+    }
 }

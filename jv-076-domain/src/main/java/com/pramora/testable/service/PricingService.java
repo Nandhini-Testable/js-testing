@@ -12,6 +12,7 @@ import com.pramora.testable.model.OrderLine;
  * Example: {@code shippingCents for silver at 4999c net is 799}.
  * Example: {@code shippingCents for gold at 2499c net is 799}.
  * Example: {@code isBulkOrder at exactly 10 units is true}.
+ * Example: {@code priceCents of a 1000c silver order is 1769}.
  */
 public final class PricingService {
 
