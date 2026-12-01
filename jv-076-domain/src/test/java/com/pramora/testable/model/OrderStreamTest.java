@@ -107,4 +107,10 @@ public class OrderStreamTest {
         o.setStatus(OrderStatus.PRICED);
         assertEquals(OrderStatus.PRICED, o.getStatus());
     }
+
+    @Test
+    public void nullPlacedOnFallsBackToTheDefault() {
+        Order o = new Order("O-N", new Customer("C-N", "N", LoyaltyTier.STANDARD, 1), null);
+        assertEquals(LocalDate.of(2026, 1, 15), o.getPlacedOn());
+    }
 }

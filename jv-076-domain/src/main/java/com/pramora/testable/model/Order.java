@@ -11,6 +11,7 @@ import java.util.Optional;
  * Example: {@code a two-line order has lineCount 2}.
  * Example: {@code a new order starts as DRAFT}.
  * Example: {@code setStatus(PRICED) changes the status}.
+ * Example: {@code a null placedOn falls back to 2026-01-15}.
  */
 public final class Order {
 
