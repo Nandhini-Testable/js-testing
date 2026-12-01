@@ -38,4 +38,9 @@ public class InputSanitizerTest {
         assertEquals("o**********", InputSanitizer.mask("order-12345"));
         assertEquals("", InputSanitizer.mask("   "));
     }
+
+    @Test
+    public void longInputIsTruncated() {
+        assertEquals(64, InputSanitizer.sanitize("a".repeat(70)).length());
+    }
 }

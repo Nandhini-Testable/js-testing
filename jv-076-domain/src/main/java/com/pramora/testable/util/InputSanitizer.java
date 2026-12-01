@@ -7,6 +7,7 @@ import java.util.function.Predicate;
  * Normalises externally supplied identifiers. The taint fixture: untrusted input
  * reaches sanitize, which is the sink guard. Uses String.strip, String.isBlank and
  * Predicate.not - all added in Java 11.
+ * Example: {@code sanitize keeps at most 64 characters}.
  */
 public final class InputSanitizer {
 
