@@ -9,6 +9,7 @@ import com.pramora.testable.model.OrderLine;
 /**
  * Prices an order. Deliberately branch-heavy: this is the class the cyclomatic and
  * cognitive complexity metrics are measured against.
+ * Example: {@code shippingCents for silver at 4999c net is 799}.
  */
 public final class PricingService {
 

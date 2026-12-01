@@ -67,4 +67,9 @@ public class PricingServiceTest {
         Order o = order(LoyaltyTier.SILVER, 5, 100L, 2);
         assertFalse(service.isBulkOrder(o));
     }
+
+    @Test
+    public void silverPaysShippingJustBelowFiftyDollars() {
+        assertEquals(799L, service.shippingCents(order(LoyaltyTier.SILVER, 5, 1000L, 1), 4999L));
+    }
 }
