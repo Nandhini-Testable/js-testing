@@ -8,6 +8,7 @@ import java.util.function.Predicate;
  * reaches sanitize, which is the sink guard. Uses String.strip, String.isBlank and
  * Predicate.not - all added in Java 11.
  * Example: {@code sanitize keeps at most 64 characters}.
+ * Example: {@code mask of ab is a*}.
  */
 public final class InputSanitizer {
 

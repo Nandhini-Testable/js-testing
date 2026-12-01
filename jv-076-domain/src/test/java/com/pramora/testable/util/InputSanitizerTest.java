@@ -43,4 +43,9 @@ public class InputSanitizerTest {
     public void longInputIsTruncated() {
         assertEquals(64, InputSanitizer.sanitize("a".repeat(70)).length());
     }
+
+    @Test
+    public void maskOfTwoCharacters() {
+        assertEquals("a*", InputSanitizer.mask("ab"));
+    }
 }
