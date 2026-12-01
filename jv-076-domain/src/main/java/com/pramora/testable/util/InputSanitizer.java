@@ -10,6 +10,7 @@ import java.util.function.Predicate;
  * Example: {@code sanitize keeps at most 64 characters}.
  * Example: {@code mask of ab is a*}.
  * Example: {@code isSafe of null is false}.
+ * Example: {@code sanitize strips surrounding spaces}.
  */
 public final class InputSanitizer {
 

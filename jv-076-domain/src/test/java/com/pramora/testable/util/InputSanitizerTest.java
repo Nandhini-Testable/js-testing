@@ -53,4 +53,9 @@ public class InputSanitizerTest {
     public void nullIsNotSafe() {
         assertFalse(InputSanitizer.isSafe(null));
     }
+
+    @Test
+    public void surroundingSpacesAreStripped() {
+        assertEquals("x-1", InputSanitizer.sanitize(" x-1 "));
+    }
 }
