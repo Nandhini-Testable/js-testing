@@ -72,4 +72,9 @@ public class PricingServiceTest {
     public void silverPaysShippingJustBelowFiftyDollars() {
         assertEquals(799L, service.shippingCents(order(LoyaltyTier.SILVER, 5, 1000L, 1), 4999L));
     }
+
+    @Test
+    public void goldPaysShippingBelowTwentyFiveDollars() {
+        assertEquals(799L, service.shippingCents(order(LoyaltyTier.GOLD, 1, 1000L, 1), 2499L));
+    }
 }
