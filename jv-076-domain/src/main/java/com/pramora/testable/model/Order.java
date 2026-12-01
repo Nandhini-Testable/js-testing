@@ -9,6 +9,7 @@ import java.util.Optional;
  * An order placed by a customer. Java 21 source level: the sequenced-collection
  * methods getFirst, getLast and reversed, none of which exists on List before 21.
  * Example: {@code a two-line order has lineCount 2}.
+ * Example: {@code a new order starts as DRAFT}.
  */
 public final class Order {
 

@@ -95,4 +95,9 @@ public class OrderStreamTest {
     public void lineCountCountsLines() {
         assertEquals(2, order().lineCount());
     }
+
+    @Test
+    public void newOrderStartsAsDraft() {
+        assertEquals(OrderStatus.DRAFT, order().getStatus());
+    }
 }
