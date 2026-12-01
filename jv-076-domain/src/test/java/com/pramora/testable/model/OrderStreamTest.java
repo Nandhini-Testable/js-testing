@@ -100,4 +100,11 @@ public class OrderStreamTest {
     public void newOrderStartsAsDraft() {
         assertEquals(OrderStatus.DRAFT, order().getStatus());
     }
+
+    @Test
+    public void setStatusChangesTheStatus() {
+        Order o = order();
+        o.setStatus(OrderStatus.PRICED);
+        assertEquals(OrderStatus.PRICED, o.getStatus());
+    }
 }

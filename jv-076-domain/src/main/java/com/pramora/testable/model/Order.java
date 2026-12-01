@@ -10,6 +10,7 @@ import java.util.Optional;
  * methods getFirst, getLast and reversed, none of which exists on List before 21.
  * Example: {@code a two-line order has lineCount 2}.
  * Example: {@code a new order starts as DRAFT}.
+ * Example: {@code setStatus(PRICED) changes the status}.
  */
 public final class Order {
 
