@@ -93,4 +93,9 @@ public class PricingNarratorTest {
     public void zeroPercentDiscountIsNotFavourable() {
         assertFalse(narrator.isFavourable(new PricingEvent.Discounted("O-22", 0L, 0)));
     }
+
+    @Test
+    public void rejectionIsNotFavourable() {
+        assertFalse(narrator.isFavourable(new PricingEvent.Rejected("O-23", "no stock")));
+    }
 }
