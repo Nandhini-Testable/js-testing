@@ -10,6 +10,7 @@ import com.pramora.testable.model.OrderLine;
  * cyclomatic complexity does not.
  * Example: {@code new silver customer with one 60000c line scores 55}.
  * Example: {@code established customer with a 250000c order scores 20}.
+ * Example: {@code a free line adds 5}.
  */
 public final class RiskScorer {
 

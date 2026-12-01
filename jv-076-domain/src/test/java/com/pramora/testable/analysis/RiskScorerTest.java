@@ -64,4 +64,11 @@ public class RiskScorerTest {
         o.addLine(new OrderLine("SKU-1", 1, 250000L));
         assertEquals(20, scorer.score(o));
     }
+
+    @Test
+    public void freeLineAddsFive() {
+        Order o = new Order("O-7", new Customer("C-7", "Old", LoyaltyTier.GOLD, 40));
+        o.addLine(new OrderLine("SKU-1", 1, 0L));
+        assertEquals(5, scorer.score(o));
+    }
 }
