@@ -53,4 +53,9 @@ public class DuplicateProcessorTest {
     public void noReliefAtExactlyTheThreshold() {
         assertEquals(100000L, new DuplicateProcessorA().process(order(1, 100000L)));
     }
+
+    @Test
+    public void fivePercentReliefAboveTheThreshold() {
+        assertEquals(190000L, new DuplicateProcessorA().process(order(1, 200000L)));
+    }
 }

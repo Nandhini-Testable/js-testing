@@ -10,6 +10,7 @@ import com.pramora.testable.model.OrderLine;
  * Example: {@code process of one 333c line is 335}.
  * Example: {@code process of one 331c line is 330}.
  * Example: {@code process of one 100000c line is 100000}.
+ * Example: {@code process of one 200000c line is 190000}.
  */
 public final class DuplicateProcessorA {
 
