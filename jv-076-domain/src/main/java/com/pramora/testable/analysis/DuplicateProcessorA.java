@@ -9,6 +9,7 @@ import com.pramora.testable.model.OrderLine;
  * two files co-change in the git history so change-coupling tools see them together.
  * Example: {@code process of one 333c line is 335}.
  * Example: {@code process of one 331c line is 330}.
+ * Example: {@code process of one 100000c line is 100000}.
  */
 public final class DuplicateProcessorA {
 

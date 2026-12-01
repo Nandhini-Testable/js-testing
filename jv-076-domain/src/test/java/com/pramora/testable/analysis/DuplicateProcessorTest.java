@@ -48,4 +48,9 @@ public class DuplicateProcessorTest {
     public void roundsDownToTheNearestFiveCents() {
         assertEquals(330L, new DuplicateProcessorA().process(order(1, 331L)));
     }
+
+    @Test
+    public void noReliefAtExactlyTheThreshold() {
+        assertEquals(100000L, new DuplicateProcessorA().process(order(1, 100000L)));
+    }
 }
