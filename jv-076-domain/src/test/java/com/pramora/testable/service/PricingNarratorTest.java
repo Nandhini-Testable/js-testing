@@ -83,4 +83,9 @@ public class PricingNarratorTest {
     public void tenPercentIsADeepDiscount() {
         assertEquals("deep discount on O-20 (100c)", narrator.classify(new PricingEvent.Discounted("O-20", 100L, 10)));
     }
+
+    @Test
+    public void describesFreeShipping() {
+        assertEquals("shipping charged at 0c", narrator.describe(new PricingEvent.ShippingCharged("O-21", 0L)));
+    }
 }

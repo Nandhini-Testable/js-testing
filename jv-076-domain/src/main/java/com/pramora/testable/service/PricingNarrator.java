@@ -10,6 +10,7 @@ import com.pramora.testable.model.PricingEvent;
  * PREVIEW in Java 17 and are final in 21, so this file cannot compile under
  * --release 17 - which is the point.
  * Example: {@code a 10 percent discount is classified as deep}.
+ * Example: {@code free shipping is described as charged at 0c}.
  */
 public final class PricingNarrator {
 
