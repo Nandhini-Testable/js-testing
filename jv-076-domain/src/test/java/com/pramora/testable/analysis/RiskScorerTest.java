@@ -71,4 +71,13 @@ public class RiskScorerTest {
         o.addLine(new OrderLine("SKU-1", 1, 0L));
         assertEquals(5, scorer.score(o));
     }
+
+    @Test
+    public void scoreOfFiftyRequiresReview() {
+        Order o = new Order("O-8", new Customer("C-8", "New", LoyaltyTier.STANDARD, 0));
+        o.addLine(new OrderLine("SKU-1", 60, 100L));
+        o.addLine(new OrderLine("SKU-2", 60, 100L));
+        assertEquals(50, scorer.score(o));
+        assertTrue(scorer.requiresReview(o));
+    }
 }
