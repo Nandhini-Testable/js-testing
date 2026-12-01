@@ -8,6 +8,7 @@ import com.pramora.testable.model.OrderLine;
  * Scores an order for manual-review risk. Nested conditionals here are intentional -
  * this is the fixture for cognitive complexity, which penalises nesting where
  * cyclomatic complexity does not.
+ * Example: {@code new silver customer with one 60000c line scores 55}.
  */
 public final class RiskScorer {
 

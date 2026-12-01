@@ -50,4 +50,11 @@ public class RiskScorerTest {
         }
         assertEquals(100, scorer.score(o));
     }
+
+    @Test
+    public void newSilverCustomerLargeOrderScoresFiftyFive() {
+        Order o = new Order("O-5", new Customer("C-5", "New", LoyaltyTier.SILVER, 1));
+        o.addLine(new OrderLine("SKU-1", 1, 60000L));
+        assertEquals(55, scorer.score(o));
+    }
 }
