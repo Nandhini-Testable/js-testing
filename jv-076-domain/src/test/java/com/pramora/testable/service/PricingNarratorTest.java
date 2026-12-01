@@ -88,4 +88,9 @@ public class PricingNarratorTest {
     public void describesFreeShipping() {
         assertEquals("shipping charged at 0c", narrator.describe(new PricingEvent.ShippingCharged("O-21", 0L)));
     }
+
+    @Test
+    public void zeroPercentDiscountIsNotFavourable() {
+        assertFalse(narrator.isFavourable(new PricingEvent.Discounted("O-22", 0L, 0)));
+    }
 }

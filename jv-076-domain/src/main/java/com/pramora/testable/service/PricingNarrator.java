@@ -11,6 +11,7 @@ import com.pramora.testable.model.PricingEvent;
  * --release 17 - which is the point.
  * Example: {@code a 10 percent discount is classified as deep}.
  * Example: {@code free shipping is described as charged at 0c}.
+ * Example: {@code a zero percent discount is not favourable}.
  */
 public final class PricingNarrator {
 
