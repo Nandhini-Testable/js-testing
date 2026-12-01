@@ -78,4 +78,9 @@ public class PricingNarratorTest {
         assertEquals(new PricingEvent.Discounted("O-8", 5L, 1),
                 new PricingEvent.Discounted("O-8", 5L, 1));
     }
+
+    @Test
+    public void tenPercentIsADeepDiscount() {
+        assertEquals("deep discount on O-20 (100c)", narrator.classify(new PricingEvent.Discounted("O-20", 100L, 10)));
+    }
 }

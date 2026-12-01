@@ -9,6 +9,7 @@ import com.pramora.testable.model.PricingEvent;
  * Java 21 source level. Pattern matching for switch and record patterns were still
  * PREVIEW in Java 17 and are final in 21, so this file cannot compile under
  * --release 17 - which is the point.
+ * Example: {@code a 10 percent discount is classified as deep}.
  */
 public final class PricingNarrator {
 
