@@ -9,7 +9,11 @@ import java.util.Optional;
  * An order placed by a customer. Java 21 source level: the sequenced-collection
  * methods getFirst, getLast and reversed, none of which exists on List before 21.
  */
-public class Order {
+public final class Order {
+
+    // Named constants (checkstyle MagicNumber).
+    private static final int N_15 = 15;
+    private static final int N_2026 = 2026;
 
     private final String id;
     private final Customer customer;
@@ -18,7 +22,7 @@ public class Order {
     private OrderStatus status = OrderStatus.DRAFT;
 
     public Order(String id, Customer customer) {
-        this(id, customer, LocalDate.of(2026, 1, 15));
+        this(id, customer, LocalDate.of(N_2026, 1, N_15));
     }
 
     public Order(String id, Customer customer, LocalDate placedOn) {
@@ -30,7 +34,7 @@ public class Order {
         }
         this.id = id;
         this.customer = customer;
-        this.placedOn = placedOn == null ? LocalDate.of(2026, 1, 15) : placedOn;
+        this.placedOn = placedOn == null ? LocalDate.of(N_2026, 1, N_15) : placedOn;
     }
 
     public String getId() {

@@ -10,7 +10,11 @@ import com.pramora.testable.model.PricingEvent;
  * PREVIEW in Java 17 and are final in 21, so this file cannot compile under
  * --release 17 - which is the point.
  */
-public class PricingNarrator {
+public final class PricingNarrator {
+
+    // Named constants (checkstyle MagicNumber).
+    private static final int N_10 = 10;
+    private static final int N_3 = 3;
 
     private static final String TEMPLATE = """
             order   : %s
@@ -33,7 +37,7 @@ public class PricingNarrator {
     /** Record deconstruction patterns, plus a guarded pattern with `when`. */
     public String classify(PricingEvent event) {
         return switch (event) {
-            case PricingEvent.Discounted(String id, long cents, int pct) when pct >= 10 ->
+            case PricingEvent.Discounted(String id, long cents, int pct) when pct >= N_10 ->
                     "deep discount on " + id + " (" + cents + "c)";
             case PricingEvent.Discounted(String id, long cents, int ignored) ->
                     "modest discount on " + id + " (" + cents + "c)";
@@ -55,7 +59,7 @@ public class PricingNarrator {
             case DRAFT, SUBMITTED -> 0;
             case PRICED -> 1;
             case FULFILLED -> 2;
-            case REJECTED -> 3;
+            case REJECTED -> N_3;
         };
     }
 

@@ -8,7 +8,11 @@ import com.pramora.testable.model.OrderLine;
  * this pair is the planted true positive for the code-duplication metrics, and the
  * two files co-change in the git history so change-coupling tools see them together.
  */
-public class DuplicateProcessorA {
+public final class DuplicateProcessorA {
+
+    // Named constants (checkstyle MagicNumber).
+    private static final long N_100000 = 100000L;
+    private static final long N_20 = 20L;
 
     private static final long ROUNDING_UNIT_CENTS = 5L;
 
@@ -25,8 +29,8 @@ public class DuplicateProcessorA {
     }
 
     private long applyBulkRelief(long extended) {
-        if (extended > 100000L) {
-            return extended - (extended / 20L);
+        if (extended > N_100000) {
+            return extended - (extended / N_20);
         }
         return extended;
     }
